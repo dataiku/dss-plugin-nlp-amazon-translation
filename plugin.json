@@ -11,9 +11,8 @@
     "supportLevel": "NOT_SUPPORTED",
     "url": "https://www.dataiku.com/product/plugins/nlp-amazon-translation/",
     "tags": [
-      "AWS",
-      "Cloud",
-      "NLP"
+      "NLP",
+      "AWS"
     ]
   }
 }

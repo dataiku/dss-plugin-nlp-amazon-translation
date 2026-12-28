@@ -6,6 +6,7 @@
 - Makefile cleanup: release_info.json lines removed
 - Updated boto3 package for Python >= 3.12
 - Added setuptools<82.0.0 to requirements
+- Updated tags
 
 ## [Version 1.1.0](https://github.com/dataiku/dss-plugin-nlp-azure-translation/releases/tag/v1.1.0) - New feature - 2023-05
 
